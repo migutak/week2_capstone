@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated artefacts (rebuild with `python main.py ingest`)
+storage/
+logs/
+
+# course brief (not part of the deliverable)
+*.pdf
